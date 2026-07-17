@@ -1,0 +1,137 @@
+/* ==========================
+   IMPORTAR ESTILOS BASE
+========================== */
+
+@import url("index.css");
+
+/* ==========================
+   LOGIN
+========================== */
+
+.login-section{
+    min-height:calc(100vh - 250px);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:80px 20px;
+    background:linear-gradient(to right,#EEF2FF,#F8FAFC);
+}
+
+.login-card{
+    width:100%;
+    max-width:450px;
+    background:var(--white);
+    border-radius:18px;
+    padding:40px;
+    box-shadow:var(--shadow);
+}
+
+.login-header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.login-header h1{
+    margin-bottom:10px;
+    color:var(--primary);
+}
+
+.login-header p{
+    color:var(--gray);
+}
+
+.form-group{
+    margin-bottom:20px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:500;
+}
+
+.form-group input{
+    width:100%;
+    padding:14px;
+    border:1px solid #d1d5db;
+    border-radius:8px;
+    font-size:15px;
+    transition:.3s;
+}
+
+.form-group input:focus{
+    outline:none;
+    border-color:var(--primary);
+}
+
+.password-box{
+    position:relative;
+}
+
+.password-box input{
+    padding-right:50px;
+}
+
+.show-password{
+    position:absolute;
+    right:15px;
+    top:50%;
+    transform:translateY(-50%);
+    border:none;
+    background:none;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.form-options{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+    font-size:.9rem;
+}
+
+.form-options a{
+    color:var(--primary);
+    text-decoration:none;
+}
+
+    .form-message{
+        min-height:20px;
+        margin-bottom:16px;
+        text-align:center;
+        font-size:.95rem;
+        opacity:0;
+        transform:translateY(-2px);
+        transition:opacity .25s ease, transform .25s ease;
+    }
+
+    .form-message.visible{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+    .form-message.error{
+        color:#dc2626;
+    }
+
+    .form-message.success{
+        color:#047857;
+    }
+    text-decoration:none;
+    font-weight:600;
+}
+
+@media(max-width:600px){
+
+    .login-card{
+        padding:30px 20px;
+    }
+
+    .form-options{
+        flex-direction:column;
+        gap:12px;
+        align-items:flex-start;
+    }
+
+}

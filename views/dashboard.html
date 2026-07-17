@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ScholarDesk | Dashboard</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../styles/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>ScholarDesk</span>
+        </div>
+
+        <nav>
+
+                <a href="dashboard.html" class="nav-btn">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    <span>
+                        Inicio
+                    </span>
+
+                </a>
+
+
+
+                <a href="estudiantes.html" class="nav-btn">
+
+                    <i class="fa-solid fa-user-graduate"></i>
+
+                    <span>
+                        Estudiantes
+                    </span>
+
+                </a>
+
+
+
+
+              
+
+
+
+            
+
+
+
+
+                <a href="reportes.html" class="nav-btn">
+
+                    <i class="fa-solid fa-chart-line"></i>
+
+                    <span>
+                        Reportes
+                    </span>
+
+                </a>
+
+
+
+
+                <a href="configuracion.html" class="nav-btn">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    <span>
+                        Configuración
+                    </span>
+
+                </a>
+
+
+            </nav>
+
+    </aside>
+
+    <!-- CONTENIDO -->
+
+    <main class="content">
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>Dashboard</h1>
+
+                <p class="subtitle">
+                    Bienvenido nuevamente 👋
+                </p>
+
+            </div>
+
+            <div class="top-actions">
+
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Buscar...">
+                </div>
+
+                <button class="notification">
+                    <i class="fa-solid fa-bell"></i>
+                </button>
+
+                <div class="profile">
+
+                    <img src="https://i.pravatar.cc/100" alt="">
+
+                    <div>
+                        <strong>Administrador</strong>
+                        <small>Online</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- MÉTRICAS -->
+
+        <section class="grid-metrics" id="metrics">
+
+        </section>
+
+        <!-- TABLA -->
+
+        <section class="table-container">
+
+            <div class="table-header">
+
+                <h2>Tareas próximas</h2>
+
+                <button>
+                    <i class="fa-solid fa-plus"></i>
+                    Nueva tarea
+                </button>
+
+            </div>
+
+            <table id="task-table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Tarea</th>
+                        <th>Fecha límite</th>
+                        <th>Estado</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="../scripts/dashboard.js"></script>
+
+</body>
+
+</html>

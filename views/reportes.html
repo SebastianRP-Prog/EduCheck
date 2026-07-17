@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ScholarDesk | Reportes</title>
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+    <link rel="stylesheet" href="../styles/reportes.css">
+
+
+</head>
+
+
+<body>
+
+
+    <div class="app">
+
+
+
+        <!-- SIDEBAR -->
+
+
+        <aside class="sidebar">
+
+
+            <div class="logo">
+
+                <i class="fa-solid fa-graduation-cap"></i>
+
+                <span>
+                    ScholarDesk
+                </span>
+
+            </div>
+
+
+
+             <nav>
+
+                <a href="dashboard.html" class="nav-btn">
+
+                    <i class="fa-solid fa-house"></i>
+
+                    <span>
+                        Inicio
+                    </span>
+
+                </a>
+
+
+
+                <a href="estudiantes.html" class="nav-btn">
+
+                    <i class="fa-solid fa-user-graduate"></i>
+
+                    <span>
+                        Estudiantes
+                    </span>
+
+                </a>
+
+
+
+
+              
+
+
+
+            
+
+
+
+
+                <a href="reportes.html" class="nav-btn">
+
+                    <i class="fa-solid fa-chart-line"></i>
+
+                    <span>
+                        Reportes
+                    </span>
+
+                </a>
+
+
+
+
+                <a href="configuracion.html" class="nav-btn">
+
+                    <i class="fa-solid fa-gear"></i>
+
+                    <span>
+                        Configuración
+                    </span>
+
+                </a>
+
+
+            </nav>
+
+
+        </aside>
+
+
+
+
+
+
+
+        <!-- CONTENIDO -->
+
+
+        <main class="content">
+
+
+
+            <header class="page-header">
+
+
+                <div>
+
+                    <h1>
+                        Reportes Académicos
+                    </h1>
+
+
+                    <p>
+                        Resumen general del rendimiento del sistema.
+                    </p>
+
+
+                </div>
+
+
+            </header>
+
+
+
+
+
+
+            <!-- TARJETAS -->
+
+
+            <section class="metrics">
+
+
+
+                <div class="metric-card">
+
+
+                    <div class="icon">
+
+                        <i class="fa-solid fa-user-graduate"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <p>
+                            Estudiantes
+                        </p>
+
+                        <h2 id="totalEstudiantes">
+                            0
+                        </h2>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+
+                <div class="metric-card">
+
+
+                    <div class="icon">
+
+                        <i class="fa-solid fa-book"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <p>
+                            Cursos
+                        </p>
+
+                        <h2 id="totalCursos">
+                            0
+                        </h2>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+
+                <div class="metric-card">
+
+
+                    <div class="icon">
+
+                        <i class="fa-solid fa-clock"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <p>
+                            Pendientes
+                        </p>
+
+                        <h2 id="tareasPendientes">
+                            0
+                        </h2>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="metric-card">
+
+
+                    <div class="icon">
+
+                        <i class="fa-solid fa-check"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <p>
+                            Finalizadas
+                        </p>
+
+                        <h2 id="tareasFinalizadas">
+                            0
+                        </h2>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+            </section>
+
+
+
+
+
+
+
+
+            <!-- TABLA -->
+
+
+            <section class="table-container">
+
+
+                <h2>
+                    Resumen de Cursos
+                </h2>
+
+
+
+                <table>
+
+
+                    <thead>
+
+
+                        <tr>
+
+                            <th>Curso</th>
+
+                            <th>Estudiantes</th>
+
+                            <th>Tareas</th>
+
+                            <th>Estado</th>
+
+
+                        </tr>
+
+
+                    </thead>
+
+
+
+                    <tbody id="tablaReportes">
+
+
+                    </tbody>
+
+
+                </table>
+
+
+
+            </section>
+
+
+
+
+
+
+        </main>
+
+
+
+
+    </div>
+
+
+
+
+
+
+    <script src="../scripts/reportes.js"></script>
+
+
+</body>
+
+</html>
